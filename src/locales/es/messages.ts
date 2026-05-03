@@ -1,0 +1,1 @@
+import type{Messages}from"@lingui/core";export const messages=JSON.parse("{\"Byd_26\":[\"You have \",[\"todoItems\"],\" item(s) left to do.\"],\"kNQIWT\":[\"You have \",[\"0\"],\" item(s) left to do.\"]}")as Messages;

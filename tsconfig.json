@@ -1,0 +1,16 @@
+{
+	"extends": "@tsconfig/strictest/tsconfig.json",
+	"compilerOptions": {
+		"allowJs": true,
+		"erasableSyntaxOnly": true,
+		"forceConsistentCasingInFileNames": true,
+		"jsx": "react-jsx",
+		"lib": ["es2022", "dom"],
+		"module": "preserve",
+		"noEmit": true,
+		"resolveJsonModule": true,
+		"rewriteRelativeImportExtensions": true,
+		"target": "es2022",
+		"verbatimModuleSyntax": true
+	}
+}
